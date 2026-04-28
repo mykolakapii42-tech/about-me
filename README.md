@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=6,11,20,30&text=Mykola%20Kapii&fontSize=56&fontAlignY=38&desc=Full%20Stack%20Mobile%20Developer%20%7C%20React%20Native%20%2B%20Expo&descAlignY=60&animation=twinkling" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=6,11,20,30&text=Mykola%20Kapii&fontSize=56&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20React%2C%20Next.js%2C%20Node.js%2C%20NestJS&descAlignY=60&animation=twinkling" alt="header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=I+build+mobile+apps+people+love+to+use;Smooth+UX%2C+clean+architecture%2C+real+business+value;From+idea+to+App+Store+%26+Google+Play" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=I+build+scalable+web+products+from+idea+to+production;Frontend-first+mindset+with+strong+backend+architecture;React+%2B+Next.js+%7C+Node.js+%2B+NestJS+%7C+Cloud+Deploy" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -17,11 +17,12 @@
 
 ## 🚀 About Me
 
-- 📱 I build mobile products with `React Native + Expo` from concept to release.
-- ⚡ I focus on performance, smooth animations, and premium-feeling UX.
-- 🧩 I design clean architecture that scales well for growing teams.
-- 🔗 I handle the full cycle: frontend, backend, integrations, CI/CD, and publishing.
-- 🎯 I deliver results: faster releases, better stability, and stronger retention.
+- 🌐 I build modern web products with a frontend-first approach and product mindset.
+- ⚛️ I craft scalable frontend systems using `React`, `TypeScript`, `Next.js`, and state/data tools.
+- 🛠️ I design robust backend services with `Node.js`, `Express`, and `NestJS`.
+- 🗄️ I work with `PostgreSQL`, `MongoDB`, and `Firebase` for reliable data layers.
+- ☁️ I deploy production systems on `AWS`, `Azure`, and `DigitalOcean`.
+- 📱 I also deliver mobile apps with `React Native + Expo` when the product needs it.
 
 <br clear="right"/>
 
@@ -103,17 +104,20 @@
 
 ## 🧪 Featured Projects
 
-### 📦 Product App
-Cross-platform app with auth, onboarding, subscriptions, and analytics.  
-**Stack:** `React Native` `Expo` `TypeScript` `TanStack Query` `Zustand` `NestJS` `PostgreSQL`
+### 🧩 SaaS Dashboard Platform
 
-### 🛒 Marketplace Mobile
-Marketplace app with search, filters, favorites, and real-time updates.  
-**Stack:** `React Native` `Expo` `Redux Toolkit` `axios` `Express` `MongoDB` `Firebase`
+Web platform with role-based access, analytics dashboards, and complex CRUD workflows.  
+**Stack:** `React` `TypeScript` `Next.js` `TanStack Query` `Zustand` `NestJS` `PostgreSQL` `AWS`
 
-### 🧭 Internal Team Tool
-Tool for operations workflows, task statuses, and reporting dashboards.  
-**Stack:** `React` `Next.js` `TypeScript` `Tailwind CSS` `NestJS` `PostgreSQL` `AWS`
+### 🛍️ E-commerce Frontend + API
+
+High-performance storefront with product search, filters, checkout flows, and admin integrations.  
+**Stack:** `Next.js` `Redux Toolkit` `axios` `Node.js` `Express` `MongoDB` `DigitalOcean`
+
+### 📱 Mobile Companion App
+
+Companion app for existing web users with authentication, notifications, and profile management.  
+**Stack:** `React Native` `Expo` `TypeScript` `Firebase` `NestJS`
 
 > I can replace these blocks with your real projects, metrics, and links.
 
